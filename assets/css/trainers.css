@@ -1,0 +1,127 @@
+/* trainers.css - Responsive Trainer Grid */
+
+.trainers-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.trainer-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #efefef;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* Flex Properties */
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 calc(33.333% - 2rem);
+    max-width: 350px;
+    min-width: 250px;
+}
+
+.trainer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.trainer-image {
+    width: 100%;
+    height: 300px;
+    /* Reduced height if sprites are small, but let's keep 300px for consistency */
+    overflow: hidden;
+    position: relative;
+    background-color: #eef2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trainer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* Changed to contain so sprites aren't cropped */
+    object-position: center;
+    transition: transform 0.3s ease;
+    image-rendering: pixelated;
+    /* Optimize for pixel art sprites */
+}
+
+.trainer-card:hover .trainer-image img {
+    transform: scale(1.1);
+    /* Slightly larger scale on hover */
+}
+
+.trainer-info {
+    padding: 1.5rem;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.trainer-name {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.trainer-region {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.trainer-status {
+    display: flex;
+    justify-content: center;
+}
+
+.status-badge {
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.status-champion {
+    background: linear-gradient(135deg, #f1c40f 0%, #f39c12 100%);
+}
+
+.status-gym-leader {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+/* Responsive Media Queries */
+
+/* Tablet (max-width: 900px) - 2 Columns */
+@media screen and (max-width: 900px) {
+    .trainer-card {
+        flex: 1 1 calc(50% - 2rem);
+        max-width: calc(50% - 2rem);
+    }
+}
+
+/* Mobile (max-width: 600px) - 1 Column */
+@media screen and (max-width: 600px) {
+    .trainer-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .trainers-grid {
+        gap: 1.5rem;
+    }
+}

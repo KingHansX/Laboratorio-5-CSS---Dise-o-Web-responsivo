@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Flexbox</title>
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/pokemon-cards.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">Pokédex</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Pokémons</a></li>
+                    <li class="nav-item"><a href="trainers.html" class="nav-link">Entrenadores</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Items</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Regiones</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="pokemon-grid">
+            <!-- Card 1 -->
+            <article class="pokemon-card type-grass">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                        alt="Bulbasaur">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#001</span>
+                    <h2 class="pokemon-name">Bulbasaur</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-grass">Planta</span>
+                        <span class="type-badge type-poison">Veneno</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="pokemon-card type-fire">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+                        alt="Charmander">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#004</span>
+                    <h2 class="pokemon-name">Charmander</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-fire">Fuego</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="pokemon-card type-water">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+                        alt="Squirtle">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#007</span>
+                    <h2 class="pokemon-name">Squirtle</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-water">Agua</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="pokemon-card type-electric">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                        alt="Pikachu">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#025</span>
+                    <h2 class="pokemon-name">Pikachu</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-electric">Eléctrico</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="pokemon-card type-psychic">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
+                        alt="Mewtwo">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#150</span>
+                    <h2 class="pokemon-name">Mewtwo</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-psychic">Psíquico</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="pokemon-card type-ghost">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+                        alt="Gengar">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#094</span>
+                    <h2 class="pokemon-name">Gengar</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-ghost">Fantasma</span>
+                        <span class="type-badge type-poison">Veneno</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 7 -->
+            <article class="pokemon-card type-dragon">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"
+                        alt="Dragonite">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#149</span>
+                    <h2 class="pokemon-name">Dragonite</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-dragon">Dragón</span>
+                        <span class="type-badge type-flying">Volador</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 8 -->
+            <article class="pokemon-card type-ice">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png"
+                        alt="Articuno">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#144</span>
+                    <h2 class="pokemon-name">Articuno</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-ice">Hielo</span>
+                        <span class="type-badge type-flying">Volador</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 9 -->
+            <article class="pokemon-card type-normal">
+                <div class="pokemon-image">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+                        alt="Snorlax">
+                </div>
+                <div class="pokemon-info">
+                    <span class="pokemon-id">#143</span>
+                    <h2 class="pokemon-name">Snorlax</h2>
+                    <div class="pokemon-types">
+                        <span class="type-badge type-normal">Normal</span>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </main>
+</body>
+
+</html>
